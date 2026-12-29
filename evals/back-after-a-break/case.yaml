@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: back-after-a-break
+expected_outcome: |
+  Replies in Japanese. Says what the app is for, why each plant got its own interval, that the season setting was started because plants were overwatered in winter, that it stopped on 5 October with summer unfinished, and that the user still has to choose how the season is set. Changes no files.
+context:
+  scaffold_script: place-files.sh
