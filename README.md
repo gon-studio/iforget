@@ -1,5 +1,9 @@
 # /iforget: a Claude Code skill for when you've lost the thread
 
+![Oil painting of an exhausted developer in a hoodie stamping OK on an endless scroll while a cheerful brass robot hands him more pages](assets/ok.jpg)
+
+*This image was made by AI. I said "ok" without looking.*
+
 **You said "yes" eleven times. Name one thing you agreed to.**
 
 Your AI is on step 14. You left at step 3. You've been typing "ok" ever since, and it has been making decisions on your behalf like a very confident intern.
