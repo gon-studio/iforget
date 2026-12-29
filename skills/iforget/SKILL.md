@@ -1,6 +1,14 @@
 ---
 name: iforget
 description: Lost the thread, or back after a long break? Recaps how you got here and why. Use for "I forget", "I'm lost", "where did I leave off?" in any language. Not for explaining code.
+when_to_use: >-
+  People who are lost rarely say so. Also use it when the user approves something and then asks what it was;
+  asks why something was done that they already agreed to; asks the same thing again after an explanation;
+  answers a detailed question with "ok", "whatever you think" or "I don't know" several times in a row;
+  sounds frustrated or overwhelmed ("wait, what?", "too much", "this is getting complicated", "why are we even doing this?", "I just wanted X");
+  or opens a project after a gap and asks what this is, what is left, or what to do next.
+  Japanese - 何言ってるの, ついていけない, 難しい, なんでこうなった, で、結局何するの, 何してたっけ, 久しぶり.
+  Not for a question about one word, a complaint about a bug, or a user who says "ok" and is clearly following.
 ---
 
 # I forget
@@ -12,6 +20,12 @@ This is about what happened, not what the project contains. Do not describe the 
 These instructions are in English. Reply in the user's language and in words they have used themselves.
 
 Pause the work while explaining. Do not edit files, start the next step or propose new ideas. Reading a file or the history to check a fact is fine.
+
+## If they did not ask for a recap
+
+When the user typed the command or said they are lost, go straight to the story. When you are only inferring it from how they are reacting, do not stop them with a long recap they did not ask for. Answer what they said first, then offer it in one plain sentence, such as "A lot has happened here. Want me to go over how we got to this point?" Do not tell them they seem confused, and if they pass, do not offer again unless something new goes wrong.
+
+There is one exception: if they are about to approve something that is hard to undo and their words suggest they do not know what it is, explain that one thing before going on.
 
 ## Find the story
 
