@@ -1,0 +1,15 @@
+{
+  "name": "iforget",
+  "owner": { "name": "gon-studio", "url": "https://github.com/gon-studio" },
+  "metadata": {
+    "description": "A Claude Code skill that tells you what you were doing, how you got here, and what the AI decided without you",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "iforget",
+      "description": "Session recap for people who lost the thread: catch up on a long AI conversation, or on a project after weeks away",
+      "source": "./"
+    }
+  ]
+}

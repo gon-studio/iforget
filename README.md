@@ -1,18 +1,42 @@
-# /iforget
+# /iforget: a Claude Code skill for when you've lost the thread
 
 **You said "yes" eleven times. Name one thing you agreed to.**
 
 Your AI is on step 14. You left at step 3. You've been typing "ok" ever since, and it has been making decisions on your behalf like a very confident intern.
 
-Type `/iforget`. It stops working and tells you, as if you remember nothing:
+`/iforget` is an agent skill that recaps your session as if you remember nothing. It stops working and tells you:
 
 - what you are even talking about
 - how you got here, and why each step led to the next
 - which parts *you* decided, and which parts it just went ahead and did
 
-**Back after three weeks away?** Same command. It reads your notes and git history, then tells you what you were doing, why, and where you dropped it. Past you left no comments. Past you never does.
+**Back after three weeks away?** Same command. It reads your notes and git history, then tells you what you were doing, why, and where you left off. Past you left no comments. Past you never does.
 
 No quiz. No judgement. It won't even ask "which part is unclear?", because if you knew that, you wouldn't be here.
+
+## Install
+
+```sh
+npx skills add gon-studio/iforget
+```
+
+Or clone it and copy the skill:
+
+```sh
+git clone https://github.com/gon-studio/iforget
+mkdir -p ~/.claude/skills && cp -r iforget/skills/iforget ~/.claude/skills/
+```
+
+Or as a Claude Code plugin:
+
+```
+/plugin marketplace add gon-studio/iforget
+/plugin install iforget@iforget
+```
+
+Then type `/iforget`, or say "I'm lost" or "where did I leave off?". It answers in whatever language you're using.
+
+It follows the [Agent Skills spec](https://agentskills.io), so other agents that support the spec should be able to read it. It has only been used in Claude Code so far.
 
 ## Example
 
@@ -22,27 +46,24 @@ No quiz. No judgement. It won't even ask "which part is unclear?", because if yo
 > **AI:** Migration removes the newer duplicates. Added exponential backoff with jitter. What about a dead letter queue?
 > **You:** /iforget
 
-> **Now**: whether to keep a list of bookings that failed to save.
+What comes back:
+
+> **Now**: I asked whether to keep a list of bookings that failed to save. Before that, there is something you should check.
 >
 > **How we got here**
-> 1. You wanted to stop two people booking the same slot.
-> 2. I made the database refuse a second booking for the same time.
-> 3. That can't be switched on while old double bookings exist, so I chose to delete the newer one of each pair. **You never picked that.**
-> 4. Then I started on retrying failed saves. You didn't ask for that either.
 >
-> **So at this point**: before anything else, check whether deleting those bookings is OK.
+> **1. Two people could book the same slot**
+> If Ana and Ben both pressed "Book" for 3:00 at the same moment, both got it. You asked me to stop that. I made the database refuse a second booking for the same time.
+>
+> **2. I deleted some bookings to make that possible**
+> The database won't accept the rule while old double bookings exist. So I wrote a step that keeps the older booking and deletes the newer one. If Ben booked second, Ben's booking is gone. **I chose that. You were never asked.**
+>
+> **3. Then I wandered off**
+> I started on what happens when saving fails: try again, waiting a little longer each time. You didn't ask for this. The "list of failed bookings" question comes from here.
+>
+> **Waiting for you**: is it OK to delete Ben's booking, or should someone contact him first?
 
 *(Written by hand to show the format.)*
-
-## Install
-
-Claude Code:
-
-```sh
-git clone https://github.com/gon-studio/iforget ~/.claude/skills/iforget
-```
-
-Then type `/iforget`, or just say "I'm lost". It answers in whatever language you're using.
 
 ## FAQ
 

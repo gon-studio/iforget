@@ -1,0 +1,10 @@
+{
+  "name": "iforget",
+  "description": "Recaps how your AI coding conversation or project got here, and why, when you have lost the thread or are back after a break",
+  "version": "1.0.0",
+  "author": { "name": "gon-studio" },
+  "homepage": "https://github.com/gon-studio/iforget",
+  "repository": "https://github.com/gon-studio/iforget",
+  "license": "MIT",
+  "skills": "./skills"
+}
