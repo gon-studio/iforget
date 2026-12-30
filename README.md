@@ -24,7 +24,7 @@ Your AI is on step 14. You left at step 3. You've been typing "ok" ever since, a
 - "I have no idea what my AI is doing any more."
 - "I haven't opened this project in a month. What is this?"
 
-**You don't even have to notice.** If you approve something and then ask what it was, or answer three detailed questions with "ok", the skill tells Claude to offer you a recap. It asks once. It's not your mother.
+**You might not even have to notice.** When you and the AI start talking past each other, like when your answer doesn't match its question or you're surprised by something you already approved, Claude may offer you a recap. It's told to ask once. It's not your mother.
 
 No quiz. No judgement. It won't even ask "which part is unclear?", because if you knew that, you wouldn't be here.
 

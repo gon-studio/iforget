@@ -2,13 +2,13 @@
 name: iforget
 description: Lost the thread, or back after a long break? Recaps how you got here and why. Use for "I forget", "I'm lost", "where did I leave off?" in any language. Not for explaining code.
 when_to_use: >-
-  People who are lost rarely say so. Also use it when the user approves something and then asks what it was;
-  asks why something was done that they already agreed to; asks the same thing again after an explanation;
-  answers a detailed question with "ok", "whatever you think" or "I don't know" several times in a row;
-  sounds frustrated or overwhelmed ("wait, what?", "too much", "this is getting complicated", "why are we even doing this?", "I just wanted X");
-  or opens a project after a gap and asks what this is, what is left, or what to do next.
-  Japanese - 何言ってるの, ついていけない, 難しい, なんでこうなった, で、結局何するの, 何してたっけ, 久しぶり.
-  Not for a question about one word, a complaint about a bug, or a user who says "ok" and is clearly following.
+  People who are lost rarely say so. Also use it when you and the user are talking past each other:
+  their reply does not fit what you just said or asked; they mean one thing by a word and you mean another;
+  they ask about, or are surprised by, something they already agreed to; they ask the same thing again after an explanation;
+  or they sound frustrated or overwhelmed ("wait, what?", "too much", "why are we even doing this?", "I just wanted X").
+  Also when they open a project after a gap and ask what this is, what is left, or what to do next.
+  Japanese - 何言ってるの, 話が噛み合わない, ついていけない, なんでこうなった, で、結局何するの, 何してたっけ, 久しぶり.
+  Not for a question about one word, a complaint about a bug, a plain change of topic, or a short "ok" from a user who is following.
 ---
 
 # I forget
