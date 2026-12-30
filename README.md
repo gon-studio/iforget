@@ -84,6 +84,16 @@ What comes back:
 **Can't I just ask "what are we doing"?**
 Yes. You didn't, though. You typed "ok".
 
+**Doesn't Claude Code already have `/recap`?**
+Yes, and it's good. It gives you one line about what happened. `/iforget` is for when you read that line and still have no idea what's going on.
+
+| | [`/recap`](https://code.claude.com/docs/en/interactive-mode#session-recap) (built in) | `/iforget` |
+|---|---|---|
+| **Length** | One line, 400 characters at most | As long as it takes to make sense, up to about three minutes of reading |
+| **Tells you** | What happened in this session | How you got here, why, and what the AI decided without you |
+| **After weeks away** | Covers the current session | Also reads your notes and git history |
+| **Best for** | "Remind me" | "Wait, what?" |
+
 **Does it fix my code?**
 No. It stops touching your code. That's the feature.
 
